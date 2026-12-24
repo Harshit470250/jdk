@@ -2555,10 +2555,10 @@ class Assembler : public AbstractAssembler {
   inline void z_vlr(   VectorRegister v1, VectorRegister v2);
 
   inline void z_vlgv(  Register r1, VectorRegister v3, int64_t d2, Register b2, int64_t m4);
-  inline void z_vlgvb( Register r1, VectorRegister v3, int64_t d2, Register b2);
-  inline void z_vlgvh( Register r1, VectorRegister v3, int64_t d2, Register b2);
-  inline void z_vlgvf( Register r1, VectorRegister v3, int64_t d2, Register b2);
-  inline void z_vlgvg( Register r1, VectorRegister v3, int64_t d2, Register b2);
+  inline void z_vlgvb( Register r1, VectorRegister v3, int64_t d2, Register b2 = Z_R0);
+  inline void z_vlgvh( Register r1, VectorRegister v3, int64_t d2, Register b2 = Z_R0);
+  inline void z_vlgvf( Register r1, VectorRegister v3, int64_t d2, Register b2 = Z_R0);
+  inline void z_vlgvg( Register r1, VectorRegister v3, int64_t d2, Register b2 = Z_R0);
 
   inline void z_vlvg(  VectorRegister v1, Register r3, int64_t d2, Register b2, int64_t m4);
   inline void z_vlvgb( VectorRegister v1, Register r3, int64_t d2, Register b2 = Z_R0);
@@ -2873,10 +2873,10 @@ class Assembler : public AbstractAssembler {
   inline void z_verllvf(VectorRegister v1, VectorRegister v2, VectorRegister v3);
   inline void z_verllvg(VectorRegister v1, VectorRegister v2, VectorRegister v3);
   inline void z_verll(  VectorRegister v1, VectorRegister v3, int64_t d2, Register b2,         int64_t m4);
-  inline void z_verllb( VectorRegister v1, VectorRegister v3, int64_t d2, Register b2);
-  inline void z_verllh( VectorRegister v1, VectorRegister v3, int64_t d2, Register b2);
-  inline void z_verllf( VectorRegister v1, VectorRegister v3, int64_t d2, Register b2);
-  inline void z_verllg( VectorRegister v1, VectorRegister v3, int64_t d2, Register b2);
+  inline void z_verllb( VectorRegister v1, VectorRegister v3, int64_t d2, Register b2 = Z_R0);
+  inline void z_verllh( VectorRegister v1, VectorRegister v3, int64_t d2, Register b2 = Z_R0);
+  inline void z_verllf( VectorRegister v1, VectorRegister v3, int64_t d2, Register b2 = Z_R0);
+  inline void z_verllg( VectorRegister v1, VectorRegister v3, int64_t d2, Register b2 = Z_R0);
   inline void z_verim(  VectorRegister v1, VectorRegister v2, VectorRegister v3, int64_t imm4, int64_t m5);
   inline void z_verimb( VectorRegister v1, VectorRegister v2, VectorRegister v3, int64_t imm4);
   inline void z_verimh( VectorRegister v1, VectorRegister v2, VectorRegister v3, int64_t imm4);
@@ -2889,10 +2889,10 @@ class Assembler : public AbstractAssembler {
   inline void z_veslvf( VectorRegister v1, VectorRegister v2, VectorRegister v3);
   inline void z_veslvg( VectorRegister v1, VectorRegister v2, VectorRegister v3);
   inline void z_vesl(   VectorRegister v1, VectorRegister v3, int64_t d2, Register b2,         int64_t m4);
-  inline void z_veslb(  VectorRegister v1, VectorRegister v3, int64_t d2, Register b2);
-  inline void z_veslh(  VectorRegister v1, VectorRegister v3, int64_t d2, Register b2);
-  inline void z_veslf(  VectorRegister v1, VectorRegister v3, int64_t d2, Register b2);
-  inline void z_veslg(  VectorRegister v1, VectorRegister v3, int64_t d2, Register b2);
+  inline void z_veslb(  VectorRegister v1, VectorRegister v3, int64_t d2, Register b2 = Z_R0);
+  inline void z_veslh(  VectorRegister v1, VectorRegister v3, int64_t d2, Register b2 = Z_R0);
+  inline void z_veslf(  VectorRegister v1, VectorRegister v3, int64_t d2, Register b2 = Z_R0);
+  inline void z_veslg(  VectorRegister v1, VectorRegister v3, int64_t d2, Register b2 = Z_R0);
 
   inline void z_vesrav( VectorRegister v1, VectorRegister v2, VectorRegister v3,               int64_t m4);
   inline void z_vesravb(VectorRegister v1, VectorRegister v2, VectorRegister v3);
@@ -2900,20 +2900,20 @@ class Assembler : public AbstractAssembler {
   inline void z_vesravf(VectorRegister v1, VectorRegister v2, VectorRegister v3);
   inline void z_vesravg(VectorRegister v1, VectorRegister v2, VectorRegister v3);
   inline void z_vesra(  VectorRegister v1, VectorRegister v3, int64_t d2, Register b2,         int64_t m4);
-  inline void z_vesrab( VectorRegister v1, VectorRegister v3, int64_t d2, Register b2);
-  inline void z_vesrah( VectorRegister v1, VectorRegister v3, int64_t d2, Register b2);
-  inline void z_vesraf( VectorRegister v1, VectorRegister v3, int64_t d2, Register b2);
-  inline void z_vesrag( VectorRegister v1, VectorRegister v3, int64_t d2, Register b2);
+  inline void z_vesrab( VectorRegister v1, VectorRegister v3, int64_t d2, Register b2 = Z_R0);
+  inline void z_vesrah( VectorRegister v1, VectorRegister v3, int64_t d2, Register b2 = Z_R0);
+  inline void z_vesraf( VectorRegister v1, VectorRegister v3, int64_t d2, Register b2 = Z_R0);
+  inline void z_vesrag( VectorRegister v1, VectorRegister v3, int64_t d2, Register b2 = Z_R0);
   inline void z_vesrlv( VectorRegister v1, VectorRegister v2, VectorRegister v3,               int64_t m4);
   inline void z_vesrlvb(VectorRegister v1, VectorRegister v2, VectorRegister v3);
   inline void z_vesrlvh(VectorRegister v1, VectorRegister v2, VectorRegister v3);
   inline void z_vesrlvf(VectorRegister v1, VectorRegister v2, VectorRegister v3);
   inline void z_vesrlvg(VectorRegister v1, VectorRegister v2, VectorRegister v3);
   inline void z_vesrl(  VectorRegister v1, VectorRegister v3, int64_t d2, Register b2,         int64_t m4);
-  inline void z_vesrlb( VectorRegister v1, VectorRegister v3, int64_t d2, Register b2);
-  inline void z_vesrlh( VectorRegister v1, VectorRegister v3, int64_t d2, Register b2);
-  inline void z_vesrlf( VectorRegister v1, VectorRegister v3, int64_t d2, Register b2);
-  inline void z_vesrlg( VectorRegister v1, VectorRegister v3, int64_t d2, Register b2);
+  inline void z_vesrlb( VectorRegister v1, VectorRegister v3, int64_t d2, Register b2 = Z_R0);
+  inline void z_vesrlh( VectorRegister v1, VectorRegister v3, int64_t d2, Register b2 = Z_R0);
+  inline void z_vesrlf( VectorRegister v1, VectorRegister v3, int64_t d2, Register b2 = Z_R0);
+  inline void z_vesrlg( VectorRegister v1, VectorRegister v3, int64_t d2, Register b2 = Z_R0);
 
   inline void z_vsl(    VectorRegister v1, VectorRegister v2, VectorRegister v3);
   inline void z_vslb(   VectorRegister v1, VectorRegister v2, VectorRegister v3);
